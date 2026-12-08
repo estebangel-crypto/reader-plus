@@ -1,0 +1,7 @@
+# Carpetas de compilacion del IDE de Arduino
+build/
+*.elf
+*.map
+*.o
+.DS_Store
+Thumbs.db
