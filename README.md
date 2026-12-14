@@ -19,4 +19,6 @@ Espanol, ingles, portugues, frances, italiano y aleman.
 
 ## Licencia
 
-Pendiente de definir.
+El codigo de Reader+ AstroWeather se distribuye bajo la **licencia MIT** (ver el archivo `LICENSE`).
+
+Este proyecto incluye **CrossPoint Reader**, un lector de libros que tiene su propia licencia MIT y su propio aviso de copyright (Copyright (c) 2025 CrossPoint Reader organization). Su texto completo esta en `instalador/LICENSE-CrossPoint.txt`.
